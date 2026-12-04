@@ -146,7 +146,7 @@ class GeneticAlgorithm:
             if expected_parent[index]:
                 expected_parent[index] -= 1
                 parent_sum -= 1
-                extra.append(copy.deepcopy(self.phenotype_vector[index]))
+                extra.append(copy.deepcopy(self.local_minimum))
                 
             index += 1
 
